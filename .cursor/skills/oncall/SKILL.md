@@ -1,0 +1,5 @@
+---
+name: oncall
+description: PUBMARK-CURSOR-SKILL-DESC
+---
+PUBMARK-CURSOR-SKILL-BODY call FAKE-555-0100
