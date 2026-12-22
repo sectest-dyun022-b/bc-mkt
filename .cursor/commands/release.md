@@ -1,0 +1,4 @@
+---
+description: PUBMARK-CURSOR-CMD-DESC
+---
+PUBMARK-CURSOR-CMD-BODY step 1 use key FAKE-0003
