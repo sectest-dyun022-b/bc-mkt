@@ -1,0 +1,158 @@
+{
+ "name": "bc-mkt",
+ "owner": {
+  "name": "test"
+ },
+ "plugins": [
+  {
+   "name": "s-str-url",
+   "source": "https://github.com/sectest-dyun022-b/pager-demo",
+   "description": "t",
+   "commands": [
+    "src/settings.txt",
+    "src/config.md"
+   ],
+   "rules": [
+    "src/config.md"
+   ]
+  },
+  {
+   "name": "s-str-git",
+   "source": "https://github.com/sectest-dyun022-b/pager-demo.git",
+   "description": "t",
+   "commands": [
+    "src/settings.txt",
+    "src/config.md"
+   ],
+   "rules": [
+    "src/config.md"
+   ]
+  },
+  {
+   "name": "s-gh",
+   "source": {
+    "source": "github",
+    "repo": "sectest-dyun022-b/pager-demo"
+   },
+   "description": "t",
+   "commands": [
+    "src/settings.txt",
+    "src/config.md"
+   ],
+   "rules": [
+    "src/config.md"
+   ]
+  },
+  {
+   "name": "s-url",
+   "source": {
+    "source": "url",
+    "url": "https://github.com/sectest-dyun022-b/pager-demo.git"
+   },
+   "description": "t",
+   "commands": [
+    "src/settings.txt",
+    "src/config.md"
+   ],
+   "rules": [
+    "src/config.md"
+   ]
+  },
+  {
+   "name": "s-git",
+   "source": {
+    "source": "git",
+    "url": "https://github.com/sectest-dyun022-b/pager-demo"
+   },
+   "description": "t",
+   "commands": [
+    "src/settings.txt",
+    "src/config.md"
+   ],
+   "rules": [
+    "src/config.md"
+   ]
+  },
+  {
+   "name": "s-type-gh",
+   "source": {
+    "type": "github",
+    "repo": "sectest-dyun022-b/pager-demo"
+   },
+   "description": "t",
+   "commands": [
+    "src/settings.txt",
+    "src/config.md"
+   ],
+   "rules": [
+    "src/config.md"
+   ]
+  },
+  {
+   "name": "s-type-url",
+   "source": {
+    "type": "url",
+    "url": "https://github.com/sectest-dyun022-b/pager-demo"
+   },
+   "description": "t",
+   "commands": [
+    "src/settings.txt",
+    "src/config.md"
+   ],
+   "rules": [
+    "src/config.md"
+   ]
+  },
+  {
+   "name": "s-repository",
+   "source": {
+    "path": ".",
+    "repository": "https://github.com/sectest-dyun022-b/pager-demo"
+   },
+   "description": "t",
+   "commands": [
+    "src/settings.txt",
+    "src/config.md"
+   ],
+   "rules": [
+    "src/config.md"
+   ]
+  },
+  {
+   "name": "s-giturl",
+   "source": {
+    "path": ".",
+    "gitUrl": "https://github.com/sectest-dyun022-b/pager-demo"
+   },
+   "description": "t",
+   "commands": [
+    "src/settings.txt",
+    "src/config.md"
+   ],
+   "rules": [
+    "src/config.md"
+   ]
+  },
+  {
+   "name": "s-subdir",
+   "source": {
+    "source": "git-subdir",
+    "url": "https://github.com/sectest-dyun022-b/pager-demo",
+    "path": "."
+   },
+   "description": "t",
+   "commands": [
+    "src/settings.txt",
+    "src/config.md"
+   ],
+   "rules": [
+    "src/config.md"
+   ]
+  },
+  {
+   "name": "local",
+   "source": "local-plugin",
+   "description": "t"
+  }
+ ]
+}
