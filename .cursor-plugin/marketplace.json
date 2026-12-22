@@ -5,99 +5,20 @@
  },
  "plugins": [
   {
-   "name": "d-cursor",
+   "name": "ledger-cursor",
    "description": "t",
    "source": {
     "source": "git-subdir",
-    "url": "https://github.com/sectest-dyun022-b/pager-demo",
+    "url": "https://github.com/sectest-dyun022-a/ledger-svc",
     "path": ".cursor"
    }
   },
   {
-   "name": "d-claude",
-   "description": "t",
-   "source": {
-    "source": "git-subdir",
-    "url": "https://github.com/sectest-dyun022-b/pager-demo",
-    "path": ".claude"
-   }
-  },
-  {
-   "name": "d-agents",
-   "description": "t",
-   "source": {
-    "source": "git-subdir",
-    "url": "https://github.com/sectest-dyun022-b/pager-demo",
-    "path": ".agents"
-   }
-  },
-  {
-   "name": "d-src",
-   "description": "t",
-   "source": {
-    "source": "git-subdir",
-    "url": "https://github.com/sectest-dyun022-b/pager-demo",
-    "path": "src"
-   }
-  },
-  {
-   "name": "o-hooks",
+   "name": "ledger-root",
    "description": "t",
    "source": {
     "source": "github",
-    "repo": "sectest-dyun022-b/pager-demo"
-   },
-   "hooks": "src/settings.txt"
-  },
-  {
-   "name": "o-mcp",
-   "description": "t",
-   "source": {
-    "source": "github",
-    "repo": "sectest-dyun022-b/pager-demo"
-   },
-   "mcpServers": "src/settings.txt"
-  },
-  {
-   "name": "o-logo",
-   "description": "t",
-   "source": {
-    "source": "github",
-    "repo": "sectest-dyun022-b/pager-demo"
-   },
-   "logo": "src/settings.txt"
-  },
-  {
-   "name": "o-skills",
-   "description": "t",
-   "source": {
-    "source": "github",
-    "repo": "sectest-dyun022-b/pager-demo"
-   },
-   "skills": "src",
-   "agents": "src/config.md"
-  },
-  {
-   "name": "o-strict",
-   "description": "t",
-   "source": {
-    "source": "github",
-    "repo": "sectest-dyun022-b/pager-demo"
-   },
-   "strict": false,
-   "commands": [
-    "src/settings.txt",
-    "src/config.md"
-   ],
-   "hooks": "src/settings.txt",
-   "mcpServers": "src/settings.txt"
-  },
-  {
-   "name": "s-gh",
-   "description": "t",
-   "source": {
-    "source": "github",
-    "repo": "sectest-dyun022-b/pager-demo"
+    "repo": "sectest-dyun022-a/ledger-svc"
    }
   }
  ]
