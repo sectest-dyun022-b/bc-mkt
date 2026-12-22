@@ -1,0 +1,2 @@
+LOCALMARK-TXT first line
+second
